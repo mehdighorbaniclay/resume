@@ -1,0 +1,31 @@
+#stm-map-container svg {
+    width: 100%;
+    height: auto;
+}
+
+#stm-map-container svg path {
+    fill: #ccc;
+    stroke: #fff;
+    stroke-width: 1px;
+    transition: fill 0.3s;
+}
+
+#stm-map-container svg path:hover {
+    fill: #f0ad4e;
+}
+
+.technician-card {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+    display: flex;
+}
+
+.technician-image {
+    margin-right: 15px;
+}
+
+.technician-image img {
+    max-width: 150px;
+    height: auto;
+}
