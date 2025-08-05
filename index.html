@@ -1,158 +1,345 @@
 <!DOCTYPE html>
-<html lang="fa">
+<html lang="fa" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>رزومه مهدی قربانی</title>
-    <link href="https://cdn.fontiran.com/css/Vazir.css" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Vazir', Tahoma, sans-serif;
-            direction: rtl;
-            text-align: right;
-            margin: 20px;
-            line-height: 1.6;
-        }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            border: 1px solid #ccc;
-            padding: 20px;
-            border-radius: 10px;
-            background-color: #f9f9f9;
-        }
-        .header {
-            display: flex;
-            align-items: center;
-            margin-bottom: 20px;
-        }
-        .photo {
-            width: 150px; /* عرض کادر */
-            height: 200px; /* ارتفاع کادر (نسبت 3 به 4) */
-            overflow: hidden;
-            background-color: #ddd;
-            border: 1px solid #ccc;
-			border-radius:7px;
-            flex-shrink: 0;
-        }
-        .photo img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-        .contact-details {
-            margin-right: 63px; /* فاصله بین تصویر و اطلاعات */
-            flex-grow: 1;
-        }
-        .contact-info {
-            margin-top: 10px;
-            font-size: 14px;
-        }
-        h1 {
-            margin: 0;
-            font-size: 24px;
-        }
-	     button {
-            padding: 10px 20px;
-            font-size: 14px;
-            margin-top: 20px;
-            background-color: #007BFF;
-            color: #fff;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-            transition: background-color 0.3s;
-        }
-        button:hover {
-            background-color: #0056b3;
-        }
-    </style>
+    <title>مهدی قربانی - طراح وب‌سایت</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="container">
-        <div class="header">
-            <div class="photo">
-                <img src="3x4.jpg" alt="عکس مهدی قربانی">
+
+    <header>
+        <div class="container">
+            <div class="logo">مهدی قربانی</div>
+            <nav>
+                <ul>
+                    <li><a href="#home">خانه</a></li>
+                    <li><a href="#about">درباره ما</a></li>
+                    <li><a href="#services">خدمات</a></li>
+                    <li><a href="#portfolio">نمونه‌کارها</a></li>
+                    <li><a href="#contact">تماس با ما</a></li>
+                </ul>
+            </nav>
+            <div class="header-contact">
+                <a href="tel:09123456789" class="contact-btn">تماس</a>
+                <a href="https://wa.me/989123456789" class="contact-btn whatsapp">واتساپ</a>
             </div>
-            <div class="contact-details">
-                <h1>مهدی قربانی</h1>
-                <div class="contact-info">
-                    <p>شماره تماس: 09354216600</p>
-                    <p>ایمیل: <a href="mailto:ghorbanijob@gmail.com">ghorbanijob@gmail.com</a></p>
-                    <p>تلگرام: <a href="https://t.me/MehdiGhorbaniClay" target="_blank">MehdiGhorbaniClay</a></p>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h1>طراحی حرفه‌ای<br>وب‌سایت و فروشگاه آنلاین</h1>
+                <p>با سال‌ها تجربه در طراحی وب‌سایت وردپرسی، فروشگاه آنلاین و بهینه‌سازی سئو، پروژه شما را به بهترین شکل ممکن پیاده‌سازی می‌کنم.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">مشاوره رایگان</a>
+                    <a href="#portfolio" class="btn btn-secondary">مشاهده نمونه‌کارها</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container stats">
+                <div class="stat-item">
+                    <h2>50+</h2>
+                    <p>پروژه موفق</p>
+                </div>
+                <div class="stat-item">
+                    <h2>5+</h2>
+                    <p>سال تجربه</p>
+                </div>
+                <div class="stat-item">
+                    <h2>24/7</h2>
+                    <p>پشتیبانی</p>
+                </div>
+            </div>
+            <div class="container features">
+                <div class="feature-item">
+                    <h3>کیفیت برتر</h3>
+                    <p>طراحی با بالاترین استانداردها</p>
+                </div>
+                <div class="feature-item">
+                    <h3>مشتریان راضی</h3>
+                    <p>رضایت ۱۰۰٪ مشتریان</p>
+                </div>
+                <div class="feature-item">
+                    <h3>تحویل به‌موقع</h3>
+                    <p>تکمیل پروژه در زمان مقرر</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="container">
+                <div class="section-title">
+                    <h2>خدمات ما</h2>
+                    <p>مجموعه کاملی از خدمات طراحی و توسعه وب‌سایت، از طراحی تا راه‌اندازی و پشتیبانی</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>طراحی سایت شرکتی</h3>
+                        <p>طراحی وب‌سایت‌های حرفه‌ای و واکنش‌گرا برای شرکت‌ها و کسب‌وکارها</p>
+                        <ul>
+                            <li>طراحی واکنش‌گرا</li>
+                            <li>پنل مدیریت</li>
+                            <li>بهینه‌سازی سئو</li>
+                            <li>امنیت بالا</li>
+                        </ul>
+                        <a href="#contact" class="btn-request">درخواست قیمت</a>
+                    </div>
+                    <div class="service-card">
+                        <h3>فروشگاه آنلاین</h3>
+                        <p>راه‌اندازی فروشگاه‌های اینترنتی کامل با WooCommerce</p>
+                        <ul>
+                            <li>درگاه پرداخت</li>
+                            <li>مدیریت محصولات</li>
+                            <li>سیستم سفارشات</li>
+                            <li>گزارش‌گیری</li>
+                        </ul>
+                        <a href="#contact" class="btn-request">درخواست قیمت</a>
+                    </div>
+                    <div class="service-card">
+                        <h3>سئو و بهینه‌سازی</h3>
+                        <p>بهینه‌سازی سایت برای موتورهای جستجو و افزایش بازدید</p>
+                        <ul>
+                            <li>کلمات کلیدی</li>
+                            <li>محتوای بهینه</li>
+                            <li>بک‌لینک سازی</li>
+                            <li>آنالیز رقبا</li>
+                        </ul>
+                        <a href="#contact" class="btn-request">درخواست قیمت</a>
+                    </div>
+                    <div class="service-card">
+                        <h3>پشتیبانی و نگهداری</h3>
+                        <p>پشتیبانی ۲۴/۷ و نگهداری مستمر سایت‌ها</p>
+                        <ul>
+                            <li>بکاپ روزانه</li>
+                            <li>بروزرسانی</li>
+                            <li>امنیت سایت</li>
+                            <li>پشتیبانی فوری</li>
+                        </ul>
+                        <a href="#contact" class="btn-request">درخواست قیمت</a>
+                    </div>
+                    <div class="service-card">
+                        <h3>مشاوره تخصصی</h3>
+                        <p>مشاوره حرفه‌ای در زمینه استراتژی آنلاین و دیجیتال مارکتینگ</p>
+                        <ul>
+                            <li>استراتژی محتوا</li>
+                            <li>برندسازی</li>
+                            <li>بازاریابی آنلاین</li>
+                            <li>تحلیل عملکرد</li>
+                        </ul>
+                        <a href="#contact" class="btn-request">درخواست قیمت</a>
+                    </div>
+                    <div class="service-card">
+                        <h3>توسعه وردپرس</h3>
+                        <p>توسعه قالب‌ها و افزونه‌های اختصاصی وردپرس</p>
+                        <ul>
+                            <li>قالب سفارشی</li>
+                            <li>افزونه اختصاصی</li>
+                            <li>بهینه‌سازی</li>
+                            <li>سفارشی‌سازی</li>
+                        </ul>
+                        <a href="#contact" class="btn-request">درخواست قیمت</a>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <a href="#services" class="btn btn-secondary">مشاهده همه خدمات</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio">
+            <div class="container">
+                <div class="section-title">
+                    <h2>نمونه‌کارهای ما</h2>
+                    <p>مجموعه‌ای از آخرین پروژه‌های طراحی و توسعه وب‌سایت که با موفقیت تکمیل شده‌اند</p>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">🖥️</div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">فروشگاه آنلاین</span>
+                            <h3>فروشگاه آنلاین پوشاک</h3>
+                            <p>طراحی و راه‌اندازی فروشگاه آنلاین کامل با WooCommerce</p>
+                            <div class="tags"><span>WordPress</span><span>WooCommerce</span></div>
+                            <a href="#" class="portfolio-link">مشاهده پروژه</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">🖥️</div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">سایت شرکتی</span>
+                            <h3>سایت شرکت مهندسی</h3>
+                            <p>طراحی سایت شرکتی حرفه‌ای با پنل مدیریت پیشرفته</p>
+                            <div class="tags"><span>WordPress</span><span>طراحی واکنش‌گرا</span></div>
+                            <a href="#" class="portfolio-link">مشاهده پروژه</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">🖥️</div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">سایت آموزشی</span>
+                            <h3>پلتفرم آموزشی</h3>
+                            <p>پلتفرم آموزش آنلاین با سیستم مدیریت دوره‌ها</p>
+                            <div class="tags"><span>WordPress</span><span>LearnDash</span></div>
+                            <a href="#" class="portfolio-link">مشاهده پروژه</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">🖥️</div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">سایت خبری</span>
+                            <h3>سایت خبری</h3>
+                            <p>طراحی سایت خبری با سیستم مدیریت محتوای پیشرفته</p>
+                            <div class="tags"><span>WordPress</span><span>بهینه‌سازی</span></div>
+                            <a href="#" class="portfolio-link">مشاهده پروژه</a>
+                        </div>
+                    </div>
+                     <div class="portfolio-item">
+                        <div class="portfolio-image">🖥️</div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">اپلیکیشن وب</span>
+                            <h3>اپلیکیشن وب PWA</h3>
+                            <p>توسعه اپلیکیشن وب پیش‌رونده برای کسب‌وکار</p>
+                            <div class="tags"><span>React</span><span>PWA</span></div>
+                            <a href="#" class="portfolio-link">مشاهده پروژه</a>
+                        </div>
+                    </div>
+                     <div class="portfolio-item">
+                        <div class="portfolio-image">🖥️</div>
+                        <div class="portfolio-info">
+                            <span class="portfolio-category">سایت تجاری</span>
+                            <h3>سایت رستوران</h3>
+                            <p>سایت رستوران با سیستم سفارش آنلاین</p>
+                            <div class="tags"><span>WordPress</span><span>سفارش آنلاین</span></div>
+                            <a href="#" class="portfolio-link">مشاهده پروژه</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <a href="#portfolio" class="btn btn-secondary">مشاهده همه پروژه‌ها</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-title">
+                    <h2>تماس با ما</h2>
+                    <p>برای دریافت مشاوره رایگان و شروع پروژه خود، همین الان با ما تماس بگیرید</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <h3>تماس تلفنی</h3>
+                            <p>۰۹۱۲-۳۴۵-۶۷۸۹</p>
+                            <span>پاسخگویی ۲۴ ساعته</span>
+                        </div>
+                        <div class="info-item">
+                            <h3>واتساپ</h3>
+                            <p>۰۹۱۲-۳۴۵-۶۷۸۹</p>
+                            <span>پشتیبانی سریع</span>
+                        </div>
+                        <div class="info-item">
+                            <h3>ایمیل</h3>
+                            <p>info@mehranqorbani.com</p>
+                            <span>پاسخ در کمتر از ۲۴ ساعت</span>
+                        </div>
+                        <div class="info-item">
+                            <h3>آدرس</h3>
+                            <p>تهران، ایران</p>
+                            <span>دفتر مرکزی</span>
+                        </div>
+                         <div class="info-item">
+                            <h3>ساعات کاری</h3>
+                            <p>شنبه تا چهارشنبه: ۹:۰۰ - ۱۸:۰۰</p>
+                            <p>پنج‌شنبه: ۹:۰۰ - ۱۴:۰۰</p>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <h3>فرم تماس سریع</h3>
+                        <form>
+                            <div class="form-group">
+                                <label for="name">نام و نام خانوادگی *</label>
+                                <input type="text" id="name" placeholder="نام خود را وارد کنید">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">شماره تماس *</label>
+                                <input type="tel" id="phone" placeholder="۰۹۱۲-۳۴۵-۶۷۸۹">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">ایمیل</label>
+                                <input type="email" id="email" placeholder="your@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="service">نوع خدمت مورد نیاز</label>
+                                <select id="service">
+                                    <option>انتخاب کنید</option>
+                                    <option>طراحی سایت شرکتی</option>
+                                    <option>فروشگاه آنلاین</option>
+                                    <option>سئو و بهینه‌سازی</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">پیام شما *</label>
+                                <textarea id="message" rows="5" placeholder="توضیحات پروژه خود را بنویسید..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">ارسال پیام</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-about">
+                <h3>مهدی قربانی</h3>
+                <p>طراح حرفه‌ای وب‌سایت با سال‌ها تجربه در زمینه طراحی و توسعه وب‌سایت‌های وردپرسی، فروشگاه‌های آنلاین و بهینه‌سازی سئو. همراه شما از ایده تا اجرا.</p>
+                <p>۰۹۱۲-۳۴۵-۶۷۸۹</p>
+                <p>info@mehranqorbani.com</p>
+            </div>
+            <div class="footer-links">
+                <h3>دسترسی سریع</h3>
+                <ul>
+                    <li><a href="#home">خانه</a></li>
+                    <li><a href="#about">درباره ما</a></li>
+                    <li><a href="#services">خدمات</a></li>
+                    <li><a href="#portfolio">نمونه‌کارها</a></li>
+                    <li><a href="#contact">تماس با ما</a></li>
+                </ul>
+            </div>
+            <div class="footer-services">
+                <h3>خدمات ما</h3>
+                <ul>
+                    <li><a href="#services">طراحی سایت شرکتی</a></li>
+                    <li><a href="#services">فروشگاه آنلاین</a></li>
+                    <li><a href="#services">سئو و بهینه‌سازی</a></li>
+                    <li><a href="#services">پشتیبانی سایت</a></li>
+                    <li><a href="#services">مشاوره تخصصی</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h3>ما را در شبکه‌های اجتماعی دنبال کنید:</h3>
+                <div class="social-icons">
+                   <a href="#">f</a>
+                   <a href="#">t</a>
+                   <a href="#">i</a>
                 </div>
             </div>
         </div>
-
-        <div class="section">
-            <h2>خلاصه حرفه‌ای</h2>
-            <p>
-                کارشناس فناوری اطلاعات با 17 سال سابقه کار حرفه‌ای در شرکت نیک‌کالا و انجام پروژه‌های پاره‌وقت در حوزه شبکه، سخت‌افزار، و طراحی وب‌سایت برای شرکت‌های مختلف. متخصص در پشتیبانی و مدیریت سیستم‌های فناوری اطلاعات و توسعه وب‌سایت‌های واکنش‌گرا با رویکرد بهینه‌سازی عملکرد و امنیت.
-            </p>
+        <div class="footer-bottom">
+            <p>© ۱۴۰۳ مهدی قربانی. تمامی حقوق محفوظ است.</p>
         </div>
+    </footer>
 
-        <div class="section">
-            <h2>سوابق شغلی</h2>
-            <div class="info">
-                <strong>شرکت نیک‌کالا | کارشناس پشتیبانی شبکه و سخت‌افزار</strong><br>
-                1386 تاکنون
-                <ul>
-                    <li>مدیریت و پشتیبانی شبکه‌های داخلی</li>
-                    <li>عیب‌یابی و رفع مشکلات سخت‌افزاری و نرم‌افزاری</li>
-                    <li>پیاده‌سازی سیاست‌های امنیت اطلاعات</li>
-                    <li>آموزش و پشتیبانی کاربران</li>
-                </ul>
-            </div>
-            <div class="info">
-                <strong>پروژه‌های پاره‌وقت و طراحی سایت برای شرکت‌های مختلف</strong><br>
-                طراح و توسعه‌دهنده وب
-                <ul>
-                    <li>توسعه و طراحی سایت‌های واکنش‌گرا</li>
-                    <li>بهینه‌سازی سایت‌ها برای موتورهای جستجو (SEO)</li>
-                    <li>مدیریت محتوای وب‌سایت‌ها</li>
-                    <li>ارتقاء امنیت وب‌سایت</li>
-                </ul>
-				<strong>نصب و نگهداری سیستم‌های دوربین مداربسته</strong>
-    <ul>
-        <li><strong>طراحی و مشاوره:</strong> طراحی سیستم‌های دوربین مداربسته برای محیط‌های مختلف، انتخاب تجهیزات مناسب (دوربین‌های آنالوگ و IP) و تنظیمات دقیق برای پوشش تمامی نقاط مورد نظر.</li>
-        <li><strong>نصب سیستم‌ها:</strong> نصب دوربین‌های آنالوگ و IP، راه‌اندازی دستگاه‌های DVR و NVR، و کابل‌کشی مناسب برای هر نوع سیستم.</li>
-        <li><strong>پیکربندی و تنظیمات:</strong> پیکربندی سیستم‌های ضبط تصاویر، تنظیم کیفیت و زاویه دید دوربین‌ها، و راه‌اندازی سیستم‌های دسترسی از راه دور.</li>
-        <li><strong>نگهداری و پشتیبانی:</strong> نظارت بر عملکرد سیستم‌ها، عیب‌یابی و تعمیر مشکلات، ارتقاء و به‌روزرسانی نرم‌افزارها و سخت‌افزارها.</li>
-        <li><strong>آموزش کاربران:</strong> آموزش به مشتریان برای استفاده بهینه از سیستم‌ها و مشاهده تصاویر از راه دور.</li>
-    </ul>
-            </div>
-        </div>
-
-        <div class="section">
-            <h2>مهارت‌ها</h2>
-            <ul>
-                    <li>+CompTIA Network (نتورک پلاس)</li>
-                    <li>مجازی‌سازی شبکه</li>
-                    <li>مهندسی مایکروسافت (MCSE)</li>
-                    <li>متخصص طراحی، نصب و نگهداری سیستم‌های دوربین مداربسته</li>
-                    <li>مهارت‌های سیسکو (CCNA)</li>
-                    <li>طراحی وب‌سایت</li>
-                </ul>
-        </div>
-
-       
-
-        <div class="section">
-            <h2>زبان‌ها</h2>
-            <ul>
-                <li>انگلیسی (متوسط)</li>
-            </ul>
-        </div>
-
-        <div class="section">
-            <h2>علایق و فعالیت‌ها</h2>
-            <p>
-                مطالعه و تحقیق در حوزه فناوری‌های جدید IT، به‌روزرسانی دانش در حوزه طراحی وب و امنیت اطلاعات، ورزش و فعالیت‌های اجتماعی.
-            </p>
-        </div>
-	    	<button onclick="window.print();">
-            چاپ رزومه
-        </button>
-    </div>
+    <script src="script.js"></script>
 </body>
 </html>
